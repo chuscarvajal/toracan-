@@ -120,9 +120,8 @@
 <!-- ════════════════════════════ NAV ════════════════════════════ -->
 <header class="sticky top-0 z-40 w-full bg-background/95 backdrop-blur-sm border-b border-[#E9E5D9]">
   <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop flex items-center justify-between h-16">
-    <a href="#" class="flex items-center gap-2 font-headline-md text-primary font-bold leading-tight">
-      <span class="material-symbols-outlined text-secondary" style="font-variation-settings:'FILL' 1;">pets</span>
-      <span class="text-[15px] md:text-base">Centro Canino<br class="md:hidden"/> <span class="text-secondary">Toledo</span></span>
+    <a href="#">
+      <img src="logo%20toracan.webp" alt="Toracan Centro Canino" class="h-12 w-auto"/>
     </a>
     <nav class="hidden md:flex items-center gap-6">
       <a href="#servicios" class="font-label-md text-on-surface-variant hover:text-primary transition-colors">Servicios</a>
@@ -391,26 +390,207 @@
           </div>
         </div>
       </div>
-      <div class="anim anim-slide-r delay-1 w-full md:w-1/2 flex flex-col gap-4">
+      <div class="anim anim-slide-r delay-1 w-full md:w-1/2">
         <img
           alt="Responsable del Centro Canino Toracan entrenando a un pastor belga"
-          class="rounded-2xl w-full h-[280px] object-cover shadow-[0_4px_24px_rgba(1,45,29,0.10)] border border-[#E9E5D9]"
+          class="rounded-2xl w-full h-[400px] object-cover shadow-[0_4px_24px_rgba(1,45,29,0.10)] border border-[#E9E5D9]"
           src="owner-training.jpg"
         />
-        <div class="grid grid-cols-2 gap-4">
-          <img
-            alt="Piscina canina del Centro Canino Toracan"
-            class="rounded-xl w-full h-[150px] object-cover border border-[#E9E5D9] tonal-shadow"
-            src="pool-dogs.jpg"
-          />
-          <img
-            alt="Exterior de las instalaciones del Centro Canino Toracan"
-            class="rounded-xl w-full h-[150px] object-cover border border-[#E9E5D9] tonal-shadow"
-            src="facility-exterior.jpg"
-          />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ GALERÍA ════════════════════════════ -->
+<section class="w-full bg-background py-16">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-10">
+      <h2 class="anim font-headline-lg text-primary mb-3">Nuestras instalaciones</h2>
+      <p class="anim delay-1 font-body-md text-on-surface-variant">Espacio, naturaleza y profesionalidad en Villamiel de Toledo</p>
+    </div>
+
+    <!-- Grid asimétrico: foto grande izquierda + 3 derecha -->
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4" style="grid-template-rows: auto;">
+
+      <!-- Foto grande: ocupa 1 col y 2 filas -->
+      <div class="col-span-1 row-span-2 group relative overflow-hidden rounded-2xl cursor-pointer" style="min-height:320px;">
+        <img src="owner-pool-dog.jpg" alt="Responsable en la piscina con un perro"
+          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 absolute inset-0"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+          <p class="text-on-primary font-label-md font-semibold text-sm">Piscina canina</p>
+        </div>
+      </div>
+
+      <!-- Foto mediana top-derecha -->
+      <div class="col-span-1 md:col-span-2 group relative overflow-hidden rounded-2xl cursor-pointer" style="height:200px;">
+        <img src="owner-training.jpg" alt="Adiestramiento profesional con pastor belga"
+          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+          <p class="text-on-primary font-label-md font-semibold text-sm">Adiestramiento profesional</p>
+        </div>
+      </div>
+
+      <!-- Foto mediana mid-derecha -->
+      <div class="group relative overflow-hidden rounded-2xl cursor-pointer" style="height:200px;">
+        <img src="pool-dogs.jpg" alt="Perros disfrutando de la piscina"
+          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+          <p class="text-on-primary font-label-md font-semibold text-sm">Perros en la piscina</p>
+        </div>
+      </div>
+
+      <!-- Foto mediana bottom-derecha -->
+      <div class="group relative overflow-hidden rounded-2xl cursor-pointer" style="height:200px;">
+        <img src="facility-exterior.jpg" alt="Exterior de las instalaciones"
+          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+          <p class="text-on-primary font-label-md font-semibold text-sm">Instalaciones exteriores</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ TARIFAS ════════════════════════════ -->
+<section id="tarifas" class="w-full py-20" style="background:#f0eded;">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+
+    <div class="text-center mb-12">
+      <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest mb-4" style="background:#1b4332;color:#a5d0b9;letter-spacing:0.12em;">Nuestras tarifas</span>
+      <h2 class="anim font-headline-lg text-primary mb-3">Precios claros, sin sorpresas</h2>
+      <p class="anim delay-1 font-body-md text-on-surface-variant max-w-xl mx-auto">Residencia canina en Toledo con habitaciones individuales y atención personalizada</p>
+    </div>
+
+    <!-- Tarjetas de precio -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-10">
+
+      <!-- Habitación Doble con Terraza -->
+      <div class="anim relative bg-surface-container-lowest rounded-2xl border-2 border-primary overflow-hidden tonal-shadow flex flex-col">
+        <div class="px-6 pt-6 pb-4">
+          <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-on-primary text-[20px]" style="font-variation-settings:'FILL' 1;">deck</span>
+          </div>
+          <h3 class="font-headline-md text-[1.15rem] text-primary mb-1">Habitación doble con terraza</h3>
+          <p class="font-body-md text-[0.875rem] text-on-surface-variant mb-4">Habitación interior de 2×2 m con acceso a terraza privada de 2×2 m</p>
+          <div class="flex items-end gap-1 mb-5">
+            <span class="text-[2.75rem] font-bold leading-none" style="color:#012d1d;font-family:'Epilogue',sans-serif;">20€</span>
+            <span class="font-label-md text-on-surface-variant mb-1">/ noche</span>
+          </div>
+        </div>
+        <div class="px-6 pb-6 mt-auto">
+          <ul class="flex flex-col gap-2">
+            <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+              Habitación interior 2×2 m
+            </li>
+            <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+              Terraza privada 2×2 m
+            </li>
+            <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+              Vídeo diario incluido
+            </li>
+          </ul>
+        </div>
+        <div class="absolute top-4 right-4">
+          <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold uppercase tracking-wide" style="background:#fea619;color:#3b1f00;">Más espacio</span>
+        </div>
+      </div>
+
+      <!-- Habitación Simple -->
+      <div class="anim delay-1 relative bg-surface-container-lowest rounded-2xl border border-[#E9E5D9] overflow-hidden tonal-shadow flex flex-col">
+        <div class="px-6 pt-6 pb-4">
+          <div class="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-on-secondary text-[20px]" style="font-variation-settings:'FILL' 1;">house</span>
+          </div>
+          <h3 class="font-headline-md text-[1.15rem] text-primary mb-1">Habitación simple</h3>
+          <p class="font-body-md text-[0.875rem] text-on-surface-variant mb-4">Habitación interior de 2×2 m, cómoda y segura</p>
+          <div class="flex items-end gap-1 mb-5">
+            <span class="text-[2.75rem] font-bold leading-none" style="color:#012d1d;font-family:'Epilogue',sans-serif;">18€</span>
+            <span class="font-label-md text-on-surface-variant mb-1">/ noche</span>
+          </div>
+        </div>
+        <div class="px-6 pb-6 mt-auto">
+          <ul class="flex flex-col gap-2">
+            <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+              Habitación interior 2×2 m
+            </li>
+            <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+              Ambiente tranquilo
+            </li>
+            <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+              Vídeo diario incluido
+            </li>
+          </ul>
         </div>
       </div>
     </div>
+
+    <!-- Suplementos + Horarios -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+
+      <!-- Suplementos -->
+      <div class="anim delay-2 bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0" style="background:#56340e;">
+            <span class="material-symbols-outlined text-[#cd9d6d] text-[18px]" style="font-variation-settings:'FILL' 1;">add_circle</span>
+          </div>
+          <h3 class="font-headline-md text-[1rem] text-primary">Suplementos</h3>
+        </div>
+        <ul class="flex flex-col gap-3">
+          <li class="flex items-center justify-between">
+            <span class="font-body-md text-[0.875rem] text-on-surface-variant">Segundo perro o más</span>
+            <span class="font-semibold text-[0.875rem]" style="color:#855300;">+7€ / perro / noche</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-body-md text-[0.875rem] text-on-surface-variant">Baño antes de salida</span>
+            <span class="font-semibold text-[0.875rem]" style="color:#855300;">+15€</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-body-md text-[0.875rem] text-on-surface-variant">Flexibilidad de horario</span>
+            <span class="font-semibold text-[0.875rem]" style="color:#855300;">Consultar</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Horarios -->
+      <div class="anim delay-3 bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-9 h-9 rounded-xl bg-primary flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-on-primary text-[18px]" style="font-variation-settings:'FILL' 1;">schedule</span>
+          </div>
+          <h3 class="font-headline-md text-[1rem] text-primary">Horarios de entrada y salida</h3>
+        </div>
+        <div class="flex flex-col gap-4">
+          <div>
+            <p class="font-label-md text-[11px] uppercase tracking-widest text-outline mb-1.5">Entrada</p>
+            <p class="font-body-md text-[0.875rem] text-on-surface-variant">L–V: <span class="font-semibold text-primary">18:00 – 20:00 h</span></p>
+            <p class="font-body-md text-[0.875rem] text-on-surface-variant">Sáb, Dom y festivos: <span class="font-semibold text-primary">12:00 – 13:00 h</span></p>
+          </div>
+          <div class="border-t border-[#E9E5D9] pt-4">
+            <p class="font-label-md text-[11px] uppercase tracking-widest text-outline mb-1.5">Salida</p>
+            <p class="font-body-md text-[0.875rem] text-on-surface-variant">L–V: <span class="font-semibold text-primary">10:00 – 13:00 h</span></p>
+            <p class="font-body-md text-[0.875rem] text-on-surface-variant">Sáb, Dom y festivos: <span class="font-semibold text-primary">10:00 – 11:00 h</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-10">
+      <a href="https://wa.me/34622483677" target="_blank" rel="noopener"
+        class="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-on-secondary transition-transform hover:scale-105 active:scale-95"
+        style="background:#855300;color:#ffffff;box-shadow:0 4px 20px rgba(133,83,0,0.35);">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings:'FILL' 1;">chat</span>
+        Consultar disponibilidad por WhatsApp
+      </a>
+    </div>
+
   </div>
 </section>
 
@@ -698,9 +878,8 @@
 <!-- ════════════════════════════ FOOTER ════════════════════════════ -->
 <footer class="w-full bg-primary text-on-primary">
   <div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max-width mx-auto gap-stack-md">
-    <div class="flex items-center gap-2 font-headline-md text-on-primary font-bold text-center md:text-left">
-      <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">pets</span>
-      Centro Canino Toracan
+    <div>
+      <img src="logo%20toracan.webp" alt="Toracan Centro Canino" class="h-10 w-auto rounded bg-white px-2 py-1"/>
     </div>
     <nav class="flex flex-wrap justify-center gap-4 md:gap-gutter">
       <a href="#servicios" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim transition-opacity">Servicios</a>
