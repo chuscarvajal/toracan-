@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Residencia Canina en Toledo | Centro Canino Toracan</title>
+<meta name="description" content="Residencia canina, adiestramiento y piscina para perros en Toledo. 4,6★ con más de 142 reseñas en Google. Llama ahora: 622 48 36 77."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'surface': '#fcf9f8',
+          'surface-dim': '#dcd9d9',
+          'surface-bright': '#fcf9f8',
+          'surface-container-lowest': '#ffffff',
+          'surface-container-low': '#f6f3f2',
+          'surface-container': '#f0eded',
+          'surface-container-high': '#eae7e7',
+          'surface-container-highest': '#e4e2e1',
+          'on-surface': '#1b1c1c',
+          'on-surface-variant': '#414844',
+          'inverse-surface': '#303030',
+          'inverse-on-surface': '#f3f0f0',
+          'outline': '#717973',
+          'outline-variant': '#c1c8c2',
+          'surface-tint': '#3f6653',
+          'primary': '#012d1d',
+          'on-primary': '#ffffff',
+          'primary-container': '#1b4332',
+          'on-primary-container': '#86af99',
+          'inverse-primary': '#a5d0b9',
+          'secondary': '#855300',
+          'on-secondary': '#ffffff',
+          'secondary-container': '#fea619',
+          'on-secondary-container': '#684000',
+          'tertiary': '#3b1f00',
+          'on-tertiary': '#ffffff',
+          'tertiary-container': '#56340e',
+          'on-tertiary-container': '#cd9d6d',
+          'primary-fixed': '#c1ecd4',
+          'primary-fixed-dim': '#a5d0b9',
+          'on-primary-fixed': '#002114',
+          'on-primary-fixed-variant': '#274e3d',
+          'secondary-fixed': '#ffddb8',
+          'secondary-fixed-dim': '#ffb95f',
+          'background': '#fcf9f8',
+          'on-background': '#1b1c1c',
+        },
+        fontFamily: {
+          'epilogue': ['Epilogue', 'sans-serif'],
+          'inter': ['Inter', 'sans-serif'],
+        },
+        maxWidth: {
+          'container-max-width': '1280px',
+        },
+        spacing: {
+          'margin-mobile': '1rem',
+          'margin-desktop': '2.5rem',
+          'stack-sm': '0.5rem',
+          'stack-md': '1rem',
+          'stack-lg': '2rem',
+          'gutter': '1.5rem',
+        },
+      }
+    }
+  }
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: #fcf9f8; color: #1b1c1c; }
+
+  .font-headline-xl  { font-family: 'Epilogue', sans-serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+  .font-headline-lg  { font-family: 'Epilogue', sans-serif; font-size: clamp(1.75rem, 3.5vw, 2rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+  .font-headline-md  { font-family: 'Epilogue', sans-serif; font-size: 1.5rem; font-weight: 600; line-height: 1.35; }
+  .font-body-lg      { font-family: 'Inter', sans-serif; font-size: 1.125rem; font-weight: 400; line-height: 1.7; }
+  .font-body-md      { font-family: 'Inter', sans-serif; font-size: 1rem; font-weight: 400; line-height: 1.6; }
+  .font-label-md     { font-family: 'Inter', sans-serif; font-size: 0.875rem; font-weight: 500; line-height: 1.45; }
+  .font-label-sm     { font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 600; line-height: 1.35; }
+
+  .text-headline-xl  { font-family: 'Epilogue', sans-serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; line-height: 1.15; }
+  .text-headline-lg  { font-family: 'Epilogue', sans-serif; font-size: clamp(1.75rem, 3.5vw, 2rem); font-weight: 700; line-height: 1.25; }
+  .text-headline-md  { font-family: 'Epilogue', sans-serif; font-size: 1.5rem; font-weight: 600; line-height: 1.35; }
+  .text-body-lg      { font-family: 'Inter', sans-serif; font-size: 1.125rem; line-height: 1.7; }
+  .text-body-md      { font-family: 'Inter', sans-serif; font-size: 1rem; line-height: 1.6; }
+  .text-label-md     { font-family: 'Inter', sans-serif; font-size: 0.875rem; font-weight: 500; }
+  .text-label-sm     { font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 600; }
+
+  .tonal-shadow       { box-shadow: 0 4px 8px rgba(1,45,29,0.04), 0 1px 3px rgba(1,45,29,0.06); }
+  .tonal-shadow-hover { box-shadow: 0 8px 16px rgba(1,45,29,0.08), 0 2px 6px rgba(1,45,29,0.08); }
+
+  .anim { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+  .anim.anim-slide-l { transform: translateX(-20px); }
+  .anim.anim-slide-r { transform: translateX(20px); }
+  .anim.visible { opacity: 1; transform: none; }
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+  .delay-4 { transition-delay: 0.4s; }
+
+  details > summary { list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+
+  @keyframes carousel-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  #reviewCarousel {
+    animation: carousel-scroll 32s linear infinite;
+  }
+  #reviewCarousel:hover { animation-play-state: paused; }
+</style>
+</head>
+<body class="bg-background">
+
+<!-- ════════════════════════════ NAV ════════════════════════════ -->
+<header class="sticky top-0 z-40 w-full bg-background/95 backdrop-blur-sm border-b border-[#E9E5D9]">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop flex items-center justify-between h-16">
+    <a href="#" class="flex items-center gap-2 font-headline-md text-primary font-bold leading-tight">
+      <span class="material-symbols-outlined text-secondary" style="font-variation-settings:'FILL' 1;">pets</span>
+      <span class="text-[15px] md:text-base">Centro Canino<br class="md:hidden"/> <span class="text-secondary">Toledo</span></span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6">
+      <a href="#servicios" class="font-label-md text-on-surface-variant hover:text-primary transition-colors">Servicios</a>
+      <a href="#sobre-nosotros" class="font-label-md text-on-surface-variant hover:text-primary transition-colors">El centro</a>
+      <a href="#resenas" class="font-label-md text-on-surface-variant hover:text-primary transition-colors">Reseñas</a>
+      <a href="#contacto" class="font-label-md text-on-surface-variant hover:text-primary transition-colors">Contacto</a>
+      <a href="tel:622483677" class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-md text-label-md px-5 py-2.5 rounded-lg font-bold hover:bg-surface-tint transition-colors tonal-shadow tonal-shadow-hover">
+        <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">phone</span>
+        622 48 36 77
+      </a>
+    </nav>
+    <button id="menuToggle" class="md:hidden text-primary" aria-label="Menú">
+      <span class="material-symbols-outlined text-[28px]">menu</span>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-background border-t border-[#E9E5D9] px-margin-mobile py-4 flex flex-col gap-4">
+    <a href="#servicios" class="font-label-md text-on-surface-variant">Servicios</a>
+    <a href="#sobre-nosotros" class="font-label-md text-on-surface-variant">El centro</a>
+    <a href="#resenas" class="font-label-md text-on-surface-variant">Reseñas</a>
+    <a href="#contacto" class="font-label-md text-on-surface-variant">Contacto</a>
+    <a href="tel:622483677" class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-md text-label-md px-5 py-2.5 rounded-lg font-bold w-fit">
+      <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">phone</span>
+      622 48 36 77
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- ════════════════════════════ HERO ════════════════════════════ -->
+<section class="w-full bg-background">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24">
+    <div class="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+      <div class="w-full md:w-1/2 flex flex-col gap-6">
+        <div class="flex items-center gap-2">
+          <div class="flex items-center gap-0.5">
+            <span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings:'FILL' 1;">star_half</span>
+          </div>
+          <span class="font-label-md text-label-md text-on-surface-variant">4,6 · 142 reseñas en Google</span>
+        </div>
+        <h1 class="anim font-headline-xl text-primary">
+          Residencia Canina<br/>en Toledo
+        </h1>
+        <p class="anim delay-1 font-body-lg text-body-lg text-on-surface-variant">
+          Tu perro merece unas vacaciones tranquilas. En Toracan ofrecemos residencia, adiestramiento y piscina en plena naturaleza — con atención personalizada y vídeos diarios para que estés tranquilo.
+        </p>
+        <div class="anim delay-2 flex flex-col sm:flex-row gap-3">
+          <a href="tel:622483677" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-label-md font-bold px-6 py-3.5 rounded-lg tonal-shadow tonal-shadow-hover hover:bg-surface-tint transition-colors">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings:'FILL' 1;">phone</span>
+            Llama ahora
+          </a>
+          <a href="https://wa.me/34622483677" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-label-md font-bold px-6 py-3.5 rounded-lg hover:opacity-90 transition-opacity">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12.031 2C6.488 2 2 6.487 2 12.031c0 1.868.49 3.618 1.346 5.137L2 22l4.988-1.306A10.01 10.01 0 0012.031 22C17.576 22 22 17.513 22 11.969 22 6.426 17.576 2 12.031 2zm5.07 14.29c-.214.6-1.057 1.097-1.73 1.24-.46.094-1.06.17-3.083-.661-2.588-1.04-4.256-3.678-4.384-3.847-.127-.169-1.038-1.38-1.038-2.634 0-1.253.655-1.87.888-2.12.232-.25.506-.313.675-.313.17 0 .338.002.487.01.156.008.365-.06.571.436.212.51.72 1.762.783 1.889.063.127.105.275.021.444-.084.17-.127.275-.254.424-.126.148-.265.33-.378.444-.127.126-.259.263-.111.516.148.253.656 1.081 1.408 1.751.969.862 1.786 1.13 2.04 1.257.253.126.402.105.55-.063.148-.169.634-.74.803-.994.169-.253.338-.211.57-.127.232.084 1.473.694 1.726.822.253.126.422.19.484.296.063.105.063.607-.15 1.21z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <div class="anim delay-3 flex flex-wrap gap-2 mt-2">
+          <span class="inline-flex items-center gap-1.5 bg-primary-fixed text-primary font-label-md text-[13px] px-3 py-1.5 rounded-full font-semibold">
+            <span class="material-symbols-outlined text-[14px]" style="font-variation-settings:'FILL' 1;">verified</span>
+            Instalaciones propias
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-secondary-fixed text-tertiary font-label-md text-[13px] px-3 py-1.5 rounded-full font-semibold">
+            <span class="material-symbols-outlined text-[14px]" style="font-variation-settings:'FILL' 1;">pool</span>
+            Piscina para perros
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-primary-fixed text-primary font-label-md text-[13px] px-3 py-1.5 rounded-full font-semibold">
+            <span class="material-symbols-outlined text-[14px]" style="font-variation-settings:'FILL' 1;">videocam</span>
+            Vídeos diarios
+          </span>
+        </div>
+      </div>
+      <div class="anim anim-slide-r delay-1 w-full md:w-1/2">
+        <img
+          alt="Perro disfrutando en la piscina del Centro Canino Toracan"
+          class="rounded-2xl w-full h-[380px] md:h-[460px] object-cover shadow-[0_8px_32px_rgba(1,45,29,0.12)] border border-[#E9E5D9]"
+          src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=700&h=460&fit=crop&q=80"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ STATS ════════════════════════════ -->
+<section class="w-full bg-primary-container border-y border-[#1b4332]">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-6">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div>
+        <p class="font-headline-md text-[1.75rem] text-secondary-container font-bold">4,6★</p>
+        <p class="font-label-sm text-on-primary-container text-[11px] uppercase tracking-wider mt-1">Valoración media</p>
+      </div>
+      <div>
+        <p class="font-headline-md text-[1.75rem] text-secondary-container font-bold">142</p>
+        <p class="font-label-sm text-on-primary-container text-[11px] uppercase tracking-wider mt-1">Reseñas en Google</p>
+      </div>
+      <div>
+        <p class="font-headline-md text-[1.75rem] text-secondary-container font-bold">4</p>
+        <p class="font-label-sm text-on-primary-container text-[11px] uppercase tracking-wider mt-1">Servicios disponibles</p>
+      </div>
+      <div>
+        <p class="font-headline-md text-[1.75rem] text-secondary-container font-bold">Toledo</p>
+        <p class="font-label-sm text-on-primary-container text-[11px] uppercase tracking-wider mt-1">Villamiel de Toledo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ SERVICIOS ════════════════════════════ -->
+<section id="servicios" class="w-full bg-background py-20">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-12">
+      <h2 class="anim font-headline-lg text-primary mb-3">Nuestros servicios</h2>
+      <p class="anim delay-1 font-body-md text-on-surface-variant max-w-xl mx-auto">Todo lo que tu perro necesita, en un solo lugar.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- Residencia -->
+      <div class="anim bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-on-primary text-[24px]" style="font-variation-settings:'FILL' 1;">home</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-[1.1rem] text-primary mb-2">Residencia Canina</h3>
+          <p class="font-body-md text-[0.9rem] text-on-surface-variant leading-relaxed">Tu perro duerme, juega y descansa en nuestras instalaciones mientras tú disfrutas de tus vacaciones sin preocupaciones.</p>
+        </div>
+        <ul class="flex flex-col gap-1.5 mt-auto">
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Estancias cortas y largas
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Vídeos diarios incluidos
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Atención personalizada
+          </li>
+        </ul>
+      </div>
+
+      <!-- Adiestramiento -->
+      <div class="anim delay-1 bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-on-secondary text-[24px]" style="font-variation-settings:'FILL' 1;">school</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-[1.1rem] text-primary mb-2">Adiestramiento</h3>
+          <p class="font-body-md text-[0.9rem] text-on-surface-variant leading-relaxed">Educación canina profesional basada en el respeto y el refuerzo positivo. Desde cachorro hasta perro adulto con problemas de conducta.</p>
+        </div>
+        <ul class="flex flex-col gap-1.5 mt-auto">
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Cachorros y adultos
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Problemas de conducta
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Obediencia básica y avanzada
+          </li>
+        </ul>
+      </div>
+
+      <!-- Piscina -->
+      <div class="anim delay-2 bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-on-tertiary text-[24px]" style="font-variation-settings:'FILL' 1;">pool</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-[1.1rem] text-primary mb-2">Piscina Canina</h3>
+          <p class="font-body-md text-[0.9rem] text-on-surface-variant leading-relaxed">Un espacio acuático pensado para que tu perro se refresque, haga ejercicio y se divierta en los meses más calurosos.</p>
+        </div>
+        <ul class="flex flex-col gap-1.5 mt-auto">
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Ejercicio y diversión
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Supervisión constante
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Disponible en temporada
+          </li>
+        </ul>
+      </div>
+
+      <!-- Guardería -->
+      <div class="anim delay-3 bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-on-primary-container text-[24px]" style="font-variation-settings:'FILL' 1;">child_care</span>
+        </div>
+        <div>
+          <h3 class="font-headline-md text-[1.1rem] text-primary mb-2">Guardería Canina</h3>
+          <p class="font-body-md text-[0.9rem] text-on-surface-variant leading-relaxed">Servicio de día para que tu perro esté bien acompañado mientras trabajas. Socialización, juego y cuidado profesional.</p>
+        </div>
+        <ul class="flex flex-col gap-1.5 mt-auto">
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Servicio diurno
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Socialización canina
+          </li>
+          <li class="flex items-center gap-2 font-label-md text-[13px] text-on-surface-variant">
+            <span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            Actividades y juego
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ SOBRE EL CENTRO ════════════════════════════ -->
+<section id="sobre-nosotros" class="w-full bg-surface-container-low py-20">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-12">
+      <h2 class="anim font-headline-lg text-primary">Sobre el centro</h2>
+    </div>
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="anim anim-slide-l w-full md:w-1/2 flex flex-col gap-6">
+        <h3 class="font-headline-lg text-[1.6rem] text-primary leading-snug">Tu perro, en buenas manos.</h3>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+          Toracan nació de una pasión genuina por los perros y por ofrecerles el mejor cuidado posible. Nuestras instalaciones en Villamiel de Toledo combinan espacio, naturaleza y profesionalidad para que tu perro se sienta como en casa.
+        </p>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Nos diferencia la transparencia: cada día te enviamos un vídeo de tu perro para que veas cómo está. Sin sorpresas, sin angustias — solo la tranquilidad de saber que está bien atendido.
+        </p>
+        <div class="flex flex-col gap-3">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center flex-shrink-0 mt-0.5">
+              <span class="material-symbols-outlined text-on-primary text-[16px]" style="font-variation-settings:'FILL' 1;">videocam</span>
+            </div>
+            <div>
+              <p class="font-label-md font-semibold text-primary">Vídeos diarios</p>
+              <p class="font-body-md text-[0.9rem] text-on-surface-variant">Te informamos cada día de cómo está tu perro con un vídeo.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-lg bg-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+              <span class="material-symbols-outlined text-on-secondary text-[16px]" style="font-variation-settings:'FILL' 1;">landscape</span>
+            </div>
+            <div>
+              <p class="font-label-md font-semibold text-primary">Entorno natural</p>
+              <p class="font-body-md text-[0.9rem] text-on-surface-variant">Instalaciones amplias en plena naturaleza, lejos del estrés urbano.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-lg bg-tertiary-container flex items-center justify-center flex-shrink-0 mt-0.5">
+              <span class="material-symbols-outlined text-on-tertiary text-[16px]" style="font-variation-settings:'FILL' 1;">favorite</span>
+            </div>
+            <div>
+              <p class="font-label-md font-semibold text-primary">Trato personalizado</p>
+              <p class="font-body-md text-[0.9rem] text-on-surface-variant">Cada perro tiene sus necesidades; las respetamos y nos adaptamos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="anim anim-slide-r delay-1 w-full md:w-1/2">
+        <img
+          alt="Instalaciones del Centro Canino Toracan en Toledo"
+          class="rounded-2xl w-full h-[400px] object-cover shadow-[0_4px_24px_rgba(1,45,29,0.10)] border border-[#E9E5D9]"
+          src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?w=600&h=400&fit=crop&q=80"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ RESEÑAS ════════════════════════════ -->
+<section id="resenas" class="w-full bg-background py-20">
+  <div class="max-w-container-max-width mx-auto">
+    <div class="text-center mb-10 px-margin-mobile md:px-margin-desktop">
+      <h2 class="anim font-headline-lg text-primary mb-3">Lo que dicen nuestros clientes</h2>
+      <p class="anim delay-1 font-body-md text-on-surface-variant max-w-2xl mx-auto">142 reseñas reales en Google Maps · 4,6 ★ de media</p>
+    </div>
+
+    <div class="overflow-hidden py-2">
+    <div id="reviewCarousel" class="flex gap-5 pb-4" style="width:max-content;">
+
+      <!-- Reseña 1 — blas ruiz -->
+      <div class="flex-shrink-0 w-[320px] md:w-[360px] bg-surface rounded-xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed flex-1">"Excelente la experiencia con la residencia canina de Toracan. Instalaciones limpias y amplias. Atención personalizada. Recogimos al perro sano, feliz y con ganas de volver. Vacaciones tranquilas sabiendo que mi perro estaba en buenas manos. Totalmente recomendable!!!"</p>
+        <div class="flex items-center gap-3 pt-2 border-t border-[#E9E5D9]">
+          <div class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center bg-[#012d1d] text-white font-semibold text-xs">BR</div>
+          <div>
+            <p class="font-label-md text-label-md font-semibold text-primary">Blas Ruiz</p>
+            <p class="font-label-sm text-label-sm text-outline">Google Maps</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reseña 2 — Antonio Mora -->
+      <div class="flex-shrink-0 w-[320px] md:w-[360px] bg-surface rounded-xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed flex-1">"Perritos muy bien atendidos, con respeto y cariño. Te informan todos los días con un vídeo de cómo están los perros. Llevo varios años dejando a mi perra y son profesionales. Recomiendo este centro al 100%."</p>
+        <div class="flex items-center gap-3 pt-2 border-t border-[#E9E5D9]">
+          <div class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center bg-[#855300] text-white font-semibold text-xs">AM</div>
+          <div>
+            <p class="font-label-md text-label-md font-semibold text-primary">Antonio Mora Juárez</p>
+            <p class="font-label-sm text-label-sm text-outline">Google Maps</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reseña 3 — Elena Rodríguez -->
+      <div class="flex-shrink-0 w-[320px] md:w-[360px] bg-surface rounded-xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed flex-1">"Maya ha estado 4 días en Toracan y la experiencia ha sido excelente. Veníamos de una mala experiencia en otra residencia y estábamos preocupados, pero aquí nos sentimos tranquilos desde el primer momento. Trato excepcional."</p>
+        <div class="flex items-center gap-3 pt-2 border-t border-[#E9E5D9]">
+          <div class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center bg-[#3b1f00] text-white font-semibold text-xs">ER</div>
+          <div>
+            <p class="font-label-md text-label-md font-semibold text-primary">Elena Rodríguez</p>
+            <p class="font-label-sm text-label-sm text-outline">Local Guide · Google Maps</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reseña 4 — snippet -->
+      <div class="flex-shrink-0 w-[320px] md:w-[360px] bg-surface rounded-xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed flex-1">"Buenas instalaciones y gran profesional para entrenamiento de perros."</p>
+        <div class="flex items-center gap-3 pt-2 border-t border-[#E9E5D9]">
+          <div class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center bg-[#1b4332] text-white font-semibold text-xs">
+            <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">person</span>
+          </div>
+          <div>
+            <p class="font-label-md text-label-md font-semibold text-primary">Cliente verificado</p>
+            <p class="font-label-sm text-label-sm text-outline">Google Maps</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reseña 5 — snippet -->
+      <div class="flex-shrink-0 w-[320px] md:w-[360px] bg-surface rounded-xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed flex-1">"Dejamos al perro tres días y salió muy contento, se le veía bien cuidado."</p>
+        <div class="flex items-center gap-3 pt-2 border-t border-[#E9E5D9]">
+          <div class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center bg-[#274e3d] text-white font-semibold text-xs">
+            <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">person</span>
+          </div>
+          <div>
+            <p class="font-label-md text-label-md font-semibold text-primary">Cliente verificado</p>
+            <p class="font-label-sm text-label-sm text-outline">Google Maps</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reseña 6 — snippet -->
+      <div class="flex-shrink-0 w-[320px] md:w-[360px] bg-surface rounded-xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+        <div class="flex items-center gap-1 text-secondary">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed flex-1">"Son muy profesionales, he tenido a la perrita en varias ocasiones y son muy buenos."</p>
+        <div class="flex items-center gap-3 pt-2 border-t border-[#E9E5D9]">
+          <div class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center bg-[#653e00] text-white font-semibold text-xs">
+            <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">person</span>
+          </div>
+          <div>
+            <p class="font-label-md text-label-md font-semibold text-primary">Cliente verificado</p>
+            <p class="font-label-sm text-label-sm text-outline">Google Maps</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+
+    <div class="text-center mt-8 px-margin-mobile md:px-margin-desktop">
+      <a href="https://maps.app.goo.gl/4Lsp8bXYm3NmmvzW9" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-secondary font-label-md font-bold hover:text-secondary-fixed-dim transition-colors">
+        Ver todas las reseñas en Google <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ FAQ ════════════════════════════ -->
+<section class="w-full bg-surface-container-low py-20">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="anim font-headline-lg text-primary mb-8 text-center">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+
+        <details class="group bg-white rounded-xl border border-surface-container-highest tonal-shadow overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <span class="font-body-lg text-[17px] font-semibold text-primary">¿Cómo sé que mi perro está bien durante su estancia?</span>
+            <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary flex-shrink-0">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+            Cada día te enviamos un vídeo de tu perro para que puedas ver cómo está, cómo se relaciona con los demás y que está contento. Queremos que disfrutes de tus vacaciones con total tranquilidad.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-surface-container-highest tonal-shadow overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <span class="font-body-lg text-[17px] font-semibold text-primary">¿Qué necesito llevar para la residencia?</span>
+            <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary flex-shrink-0">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+            Es necesario que tu perro esté al día de vacunas y desparasitado. Puedes traer su cama, juguetes o cualquier objeto familiar que le aporte seguridad. Nosotros nos encargamos de la alimentación, aunque también podemos usar la suya si lo prefieres.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-surface-container-highest tonal-shadow overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <span class="font-body-lg text-[17px] font-semibold text-primary">¿Ofrecéis adiestramiento combinado con residencia?</span>
+            <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary flex-shrink-0">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+            Sí. Podemos aprovechar la estancia de tu perro para trabajar aspectos de obediencia o corrección de conducta. Es una forma muy eficiente de avanzar en el adiestramiento mientras tú estás de viaje.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-surface-container-highest tonal-shadow overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <span class="font-body-lg text-[17px] font-semibold text-primary">¿La piscina está disponible todo el año?</span>
+            <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary flex-shrink-0">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+            La piscina canina está disponible en temporada de primavera y verano. Consulta disponibilidad cuando reserves tu plaza.
+          </div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-surface-container-highest tonal-shadow overflow-hidden">
+          <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+            <span class="font-body-lg text-[17px] font-semibold text-primary">¿Cómo puedo reservar?</span>
+            <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180 text-primary flex-shrink-0">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+            Llámanos al <strong>622 48 36 77</strong> o escríbenos por WhatsApp. Cuéntanos las fechas, el número de perros y el servicio que necesitas, y te confirmamos disponibilidad.
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ CONTACTO + MAPA ════════════════════════════ -->
+<section id="contacto" class="w-full bg-background py-20">
+  <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-12">
+      <h2 class="anim font-headline-lg text-primary mb-3">Dónde encontrarnos</h2>
+      <p class="anim delay-1 font-body-md text-on-surface-variant">Villamiel de Toledo · A pocos minutos de Toledo capital</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+
+      <!-- Info + formulario -->
+      <div class="flex flex-col gap-6">
+        <div class="bg-primary rounded-2xl p-6 text-on-primary flex flex-col gap-4">
+          <h3 class="font-headline-md text-[1.2rem]">Contacto directo</h3>
+          <a href="tel:622483677" class="flex items-center gap-4 hover:opacity-80 transition-opacity">
+            <span class="material-symbols-outlined text-secondary-container text-[24px]" style="font-variation-settings:'FILL' 1;">phone</span>
+            <div>
+              <p class="font-label-sm text-primary-fixed-dim uppercase tracking-wider">Teléfono</p>
+              <p class="font-body-md font-semibold">622 48 36 77</p>
+            </div>
+          </a>
+          <a href="https://wa.me/34622483677" target="_blank" rel="noopener" class="flex items-center gap-4 hover:opacity-80 transition-opacity">
+            <span class="material-symbols-outlined text-secondary-container text-[24px]" style="font-variation-settings:'FILL' 1;">chat</span>
+            <div>
+              <p class="font-label-sm text-primary-fixed-dim uppercase tracking-wider">WhatsApp</p>
+              <p class="font-body-md font-semibold">622 48 36 77</p>
+            </div>
+          </a>
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined text-secondary-container text-[24px]" style="font-variation-settings:'FILL' 1;">schedule</span>
+            <div>
+              <p class="font-label-sm text-primary-fixed-dim uppercase tracking-wider">Horario</p>
+              <p class="font-body-md">Abierto · Cierra a las 18:00</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined text-secondary-container text-[24px]" style="font-variation-settings:'FILL' 1;">location_on</span>
+            <div>
+              <p class="font-label-sm text-primary-fixed-dim uppercase tracking-wider">Dirección</p>
+              <p class="font-body-md">Cam. Torre, Villamiel de Toledo</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="font-body-md text-on-surface-variant"><strong class="text-primary">4,6 ★</strong> · 142 reseñas verificadas en Google</span>
+          </div>
+          <a href="https://maps.app.goo.gl/4Lsp8bXYm3NmmvzW9" target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-md font-bold px-5 py-3 rounded-lg hover:bg-surface-tint transition-colors w-fit">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">map</span>
+            Ver ficha en Google Maps
+          </a>
+        </div>
+
+        <!-- Formulario → WhatsApp -->
+        <div class="bg-surface-container-lowest rounded-2xl p-6 border border-[#E9E5D9] tonal-shadow">
+          <h3 class="font-headline-md text-[1.1rem] text-primary mb-4">Consulta sin compromiso</h3>
+          <form onsubmit="handleSubmit(event)" class="flex flex-col gap-4">
+            <div>
+              <label class="font-label-md text-label-md text-primary block mb-1.5" for="name">Tu nombre</label>
+              <input id="name" required type="text" placeholder="Ej. María García"
+                class="w-full bg-white border border-[#E9E5D9] rounded-lg px-4 py-2.5 font-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors"/>
+            </div>
+            <div>
+              <label class="font-label-md text-label-md text-primary block mb-1.5" for="dogInfo">Tu perro</label>
+              <input id="dogInfo" required type="text" placeholder="Raza, edad y nombre"
+                class="w-full bg-white border border-[#E9E5D9] rounded-lg px-4 py-2.5 font-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors"/>
+            </div>
+            <div>
+              <label class="font-label-md text-label-md text-primary block mb-1.5" for="message">¿En qué podemos ayudarte?</label>
+              <textarea id="message" rows="3" placeholder="Cuéntanos qué servicio necesitas y las fechas..."
+                class="w-full bg-white border border-[#E9E5D9] rounded-lg px-4 py-2.5 font-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors resize-none"></textarea>
+            </div>
+            <button type="submit" class="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white font-label-md font-bold px-6 py-3 rounded-lg hover:opacity-90 transition-opacity">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12.031 2C6.488 2 2 6.487 2 12.031c0 1.868.49 3.618 1.346 5.137L2 22l4.988-1.306A10.01 10.01 0 0012.031 22C17.576 22 22 17.513 22 11.969 22 6.426 17.576 2 12.031 2zm5.07 14.29c-.214.6-1.057 1.097-1.73 1.24-.46.094-1.06.17-3.083-.661-2.588-1.04-4.256-3.678-4.384-3.847-.127-.169-1.038-1.38-1.038-2.634 0-1.253.655-1.87.888-2.12.232-.25.506-.313.675-.313.17 0 .338.002.487.01.156.008.365-.06.571.436.212.51.72 1.762.783 1.889.063.127.105.275.021.444-.084.17-.127.275-.254.424-.126.148-.265.33-.378.444-.127.126-.259.263-.111.516.148.253.656 1.081 1.408 1.751.969.862 1.786 1.13 2.04 1.257.253.126.402.105.55-.063.148-.169.634-.74.803-.994.169-.253.338-.211.57-.127.232.084 1.473.694 1.726.822.253.126.422.19.484.296.063.105.063.607-.15 1.21z"/></svg>
+              Enviar por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Mapa -->
+      <div class="flex flex-col gap-4">
+        <div class="rounded-2xl overflow-hidden border border-[#E9E5D9] tonal-shadow h-[480px]">
+          <iframe
+            title="Ubicación Centro Canino Toracan"
+            class="w-full h-full"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d-4.1375063!3d39.9940518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd41dc1c6c5640e5%3A0x782a7b634bfb3252!2sCentro%20Canino%20Toracan!5e0!3m2!1ses!2ses!4v1716370000000!5m2!1ses!2ses"
+          ></iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ════════════════════════════ FOOTER ════════════════════════════ -->
+<footer class="w-full bg-primary text-on-primary">
+  <div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max-width mx-auto gap-stack-md">
+    <div class="flex items-center gap-2 font-headline-md text-on-primary font-bold text-center md:text-left">
+      <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">pets</span>
+      Centro Canino Toracan
+    </div>
+    <nav class="flex flex-wrap justify-center gap-4 md:gap-gutter">
+      <a href="#servicios" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim transition-opacity">Servicios</a>
+      <a href="#sobre-nosotros" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim transition-opacity">El centro</a>
+      <a href="#resenas" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim transition-opacity">Reseñas</a>
+      <a href="#contacto" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim transition-opacity">Contacto</a>
+      <a href="https://maps.app.goo.gl/4Lsp8bXYm3NmmvzW9" target="_blank" rel="noopener" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim transition-opacity">Google Maps</a>
+    </nav>
+    <div class="font-body-md text-sm text-on-primary opacity-70 text-center md:text-right">
+      © 2025 Centro Canino Toracan · Toledo
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/34622483677" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"
+   class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-[0_4px_16px_rgba(0,0,0,0.2)] hover:scale-110 transition-transform">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7">
+    <path d="M12.031 2C6.488 2 2 6.487 2 12.031c0 1.868.49 3.618 1.346 5.137L2 22l4.988-1.306A10.01 10.01 0 0012.031 22C17.576 22 22 17.513 22 11.969 22 6.426 17.576 2 12.031 2zm5.07 14.29c-.214.6-1.057 1.097-1.73 1.24-.46.094-1.06.17-3.083-.661-2.588-1.04-4.256-3.678-4.384-3.847-.127-.169-1.038-1.38-1.038-2.634 0-1.253.655-1.87.888-2.12.232-.25.506-.313.675-.313.17 0 .338.002.487.01.156.008.365-.06.571.436.212.51.72 1.762.783 1.889.063.127.105.275.021.444-.084.17-.127.275-.254.424-.126.148-.265.33-.378.444-.127.126-.259.263-.111.516.148.253.656 1.081 1.408 1.751.969.862 1.786 1.13 2.04 1.257.253.126.402.105.55-.063.148-.169.634-.74.803-.994.169-.253.338-.211.57-.127.232.084 1.473.694 1.726.822.253.126.422.19.484.296.063.105.063.607-.15 1.21z"/>
+  </svg>
+</a>
+
+<script>
+  // ── Carousel cloning ──
+  (function() {
+    const carousel = document.getElementById('reviewCarousel');
+    if (!carousel) return;
+    Array.from(carousel.querySelectorAll('.flex-shrink-0')).forEach(function(card) {
+      carousel.appendChild(card.cloneNode(true));
+    });
+  })();
+
+  // ── Menú móvil ──
+  document.getElementById('menuToggle').addEventListener('click', function() {
+    document.getElementById('mobileMenu').classList.toggle('hidden');
+  });
+
+  // ── Formulario → WhatsApp ──
+  function handleSubmit(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const dog  = document.getElementById('dogInfo').value;
+    const msg  = document.getElementById('message').value;
+    const text = encodeURIComponent('Hola, me llamo ' + name + '. Mi perro es ' + dog + '. ' + msg);
+    window.open('https://wa.me/34622483677?text=' + text, '_blank');
+  }
+
+  // ── IntersectionObserver: animaciones de entrada ──
+  (function() {
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.anim').forEach(function(el) { observer.observe(el); });
+  })();
+
+  // ── FAQ accordion ──
+  document.querySelectorAll('details').forEach(function(detail) {
+    detail.addEventListener('toggle', function() {
+      if (detail.open) {
+        document.querySelectorAll('details').forEach(function(other) {
+          if (other !== detail) other.removeAttribute('open');
+        });
+      }
+    });
+  });
+</script>
+</body>
+</html>
